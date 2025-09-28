@@ -1,0 +1,25 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Q6 - Doanh số bán hàng trung bình theo khung giờ</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Q6 - Doanh số bán hàng trung bình theo khung giờ</h1>
+    <p>Dữ liệu từ DB (SQLite)</p>
+    <nav><a href="/">⬅ Quay lại menu</a></nav>
+  </header>
+
+  <main>
+    <div class="chart-container">
+      <svg id="chart" width="1000" height="600"></svg>
+    </div>
+  </main>
+
+  <script src="{% static 'js/q6.js' %}"></script>
+</body>
+</html>
